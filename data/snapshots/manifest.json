@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "mode": "historical_snapshot",
+  "series": {
+    "ipca": {
+      "code": 433,
+      "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F01%2F2022&dataFinal=31%2F12%2F2025",
+      "fetched_at": "2026-12-01T19:09:22.525167+00:00",
+      "sha256": "3910a5383c8ec21119ae739ed3662f49feabfab6bcbbbbcd702d279612bacfc2",
+      "count": 48,
+      "start": "2022-01-01",
+      "end": "2025-12-01"
+    },
+    "selic": {
+      "code": 432,
+      "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01%2F01%2F2022&dataFinal=31%2F12%2F2025",
+      "fetched_at": "2026-12-01T19:09:22.763363+00:00",
+      "sha256": "27444c2d71a53362fbf33a841feb99970594ab02b86206db3a0f23aae76b7a8f",
+      "count": 1461,
+      "start": "2022-01-01",
+      "end": "2025-12-31"
+    },
+    "usd": {
+      "code": 1,
+      "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01%2F01%2F2022&dataFinal=31%2F12%2F2025",
+      "fetched_at": "2026-12-01T19:09:24.768492+00:00",
+      "sha256": "6a4667997b18c79272b4a3ebbe59fe7c6e072ec5e9e306969d5e21c0899b3be7",
+      "count": 1005,
+      "start": "2022-01-03",
+      "end": "2025-12-31"
+    }
+  }
+}

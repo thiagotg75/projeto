@@ -1,0 +1,8 @@
+.venv/
+.vendor/
+__pycache__/
+*.py[cod]
+data/*.sqlite*
+.env
+.coverage
+.pytest_cache/

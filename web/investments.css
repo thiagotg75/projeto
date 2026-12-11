@@ -1,0 +1,104 @@
+/* Investment projection: scoped styles reuse the Vértice design system. */
+.investment-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, .78fr) minmax(0, 1.5fr);
+  gap: 22px;
+  align-items: start;
+}
+.investment-form-panel { padding: 26px; }
+.investment-form-panel h2 { font-size: 23px; margin-bottom: 10px; }
+.investment-intro { font-size: 12px; color: #76866b; line-height: 1.8; }
+.investment-form-panel label {
+  display: block;
+  font-size: 11px;
+  color: #647657;
+  margin: 21px 0 8px;
+}
+.investment-form-panel .money-input input { font-size: 21px; min-height: 50px; }
+.investment-field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.rate-input { display: flex; align-items: center; background: #fbfcf8; border: 1px solid #dce3d2; border-radius: 7px; padding-right: 12px; }
+.rate-input input { min-width: 0; border: 0; background: transparent; }
+.rate-input span { color: #74876a; font-size: 12px; }
+.field-hint { float: right; color: #819175; font-size: 10px; }
+.investment-presets { display: flex; gap: 6px; margin-top: 10px; }
+.investment-presets button { flex: 1; font-size: 10px; background: #f2f5ec; border-radius: 5px; padding: 7px 3px; color: #748669; border: 1px solid transparent; }
+.investment-presets button.selected { color: #3d5d2e; background: #e8f0dd; border-color: #d6e2c4; }
+.investment-example { font-size: 10px; color: #79866f; line-height: 1.8; margin: 18px 0; }
+.investment-submit { width: 100%; min-height: 43px; font-size: 11px; }
+.investment-error { font-size: 11px; color: #9d5938; background: #fff1e7; border: 1px solid #efd5c4; border-radius: 6px; padding: 11px; margin: 15px 0 0; }
+.investment-form-note { display: flex; align-items: start; gap: 8px; border-top: 1px solid #e5e9de; padding-top: 17px; margin: 20px 0 0; color: #73846a; font-size: 10px; line-height: 1.8; }
+.investment-form-note svg { height: 14px; width: 14px; margin-top: 2px; }
+.investment-results { display: grid; gap: 17px; min-width: 0; }
+.investment-results[aria-busy="true"] { opacity: .65; }
+.investment-hero { background: #213727; color: #e6f0db; border: 1px solid #2e4830; border-radius: 13px; padding: 25px 28px; position: relative; overflow: hidden; }
+.investment-hero::after { content: "↗"; position: absolute; font-size: 190px; line-height: 1; right: -14px; top: -7px; color: #2e4830; pointer-events: none; }
+.investment-result-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; position: relative; z-index: 1; }
+.investment-result-top .tiny-label { color: #bdd3a7; font-size: 9px; margin: 0; }
+.investment-result-top > span { font-size: 10px; color: #b9ceaa; background: #344e32; padding: 5px 8px; border-radius: 4px; white-space: nowrap; }
+.investment-balance { font-size: clamp(30px, 3.25vw, 48px); font-weight: 500; letter-spacing: -1.5px; line-height: 1.25; margin: 20px 0 10px; position: relative; z-index: 1; overflow-wrap: anywhere; }
+.investment-hero > p { font-size: 11px; color: #b4c8a6; line-height: 1.8; position: relative; z-index: 1; margin-bottom: 23px; }
+.investment-breakdown { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; border-top: 1px solid #425b39; padding-top: 18px; position: relative; z-index: 1; }
+.investment-breakdown span { display: block; font-size: 10px; color: #b2c5a4; margin-bottom: 5px; }
+.investment-breakdown strong { font-size: 18px; font-weight: 500; color: #edf4e4; overflow-wrap: anywhere; }
+.investment-breakdown > div:last-child strong { color: #d0eaaa; }
+.investment-rate-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.investment-rate-cards article { padding: 19px 20px; min-width: 0; }
+.investment-rate-cards strong { display: block; font-size: 26px; font-weight: 500; letter-spacing: -.7px; margin: 10px 0 7px; overflow-wrap: anywhere; }
+.investment-rate-cards article > span:last-child { font-size: 10px; color: #728269; }
+.investment-rate-cards .tiny-label { font-size: 8px; letter-spacing: .8px; }
+.investment-chart-panel { padding: 21px; }
+.investment-chart-panel .panel-heading { margin-bottom: 16px; }
+.investment-chart-legend { gap: 18px; flex-wrap: wrap; font-size: 10px; }
+.investment-capital-dot { background: #b8ad91; }
+.investment-capital-line { stroke-dasharray: 5 5; }
+#investment-chart { height: 220px; margin-top: 6px; }
+#investment-chart .chart-tooltip { max-width: calc(100% - 20px); white-space: normal; left: 10px; }
+.investment-chart-panel .section-note { font-size: 9px; margin-top: 0; }
+.investment-ledger { margin-top: 24px; padding: 24px; }
+.investment-ledger .panel-heading { margin-bottom: 19px; align-items: start; flex-wrap: wrap; }
+.investment-ledger-summary { font-size: 10px; }
+.investment-ledger-actions { display: flex; align-items: center; gap: 10px; }
+.investment-ledger-actions .chart-tabs button { font-size: 10px; padding: 7px 10px; }
+.investment-ledger th { font-size: 8px; padding: 12px; }
+.investment-ledger td { font-size: 11px; padding: 13px 12px; font-variant-numeric: tabular-nums; }
+.investment-ledger td:nth-child(2) { font-weight: 400; color: #77876a; }
+.investment-ledger .investment-yield-cell { color: #56713e; }
+.investment-ledger .investment-balance-cell { color: #344e2a; font-weight: 600; }
+.investment-method { align-items: start; }
+.investment-method p + p { margin-top: 10px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-width: 1150px) {
+  .investment-layout { grid-template-columns: minmax(240px, .9fr) minmax(0, 1.3fr); gap: 17px; }
+  .investment-form-panel { padding: 22px; }
+  .investment-hero { padding: 23px; }
+  .investment-result-top { flex-wrap: wrap; }
+  .investment-balance { font-size: 34px; }
+  .investment-breakdown { gap: 12px; }
+  .investment-breakdown strong { font-size: 16px; }
+  .investment-rate-cards { gap: 10px; }
+  .investment-rate-cards article { padding: 16px; }
+  .investment-rate-cards strong { font-size: 23px; }
+  .investment-rate-cards article > span:last-child { font-size: 9px; }
+}
+@media (max-width: 950px) {
+  .investment-layout { grid-template-columns: 1fr; }
+  .investment-balance { font-size: 43px; }
+  .investment-rate-cards strong { font-size: 28px; }
+  .investment-breakdown strong { font-size: 21px; }
+  .investment-badge { display: none; }
+}
+@media (max-width: 600px) {
+  .investment-layout { gap: 18px; }
+  .investment-hero { padding: 22px; }
+  .investment-balance { font-size: 36px; }
+  .investment-breakdown strong { font-size: 18px; }
+  .investment-rate-cards article { padding: 16px 13px; }
+  .investment-rate-cards strong { font-size: 24px; }
+  .investment-rate-cards .tiny-label { font-size: 7px; }
+  .investment-chart-legend { font-size: 9px; gap: 10px; }
+  .investment-chart-panel { padding: 19px 14px; }
+  .investment-ledger { padding: 20px 15px; }
+  .investment-ledger-actions { width: 100%; justify-content: space-between; }
+  #investment-chart { height: 205px; }
+  .investment-ledger .pagination { flex-wrap: wrap; gap: 12px; }
+}
